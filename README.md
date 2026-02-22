@@ -66,9 +66,16 @@ Swagger UI:
 
 ## Local Run
 
+Prerequisites:
+- Java 17+
+- Maven (`mvn` available in terminal)
+- Node.js 18+
+- Docker Desktop
+
 ### 1) Start PostgreSQL
 
 ```bash
+# from project root (folder containing docker-compose.yml)
 docker compose up -d
 ```
 
