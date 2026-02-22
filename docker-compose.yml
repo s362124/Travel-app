@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: travel_deals_postgres
+    environment:
+      POSTGRES_DB: travel_deals
+      POSTGRES_USER: travel_user
+      POSTGRES_PASSWORD: travel_password
+    ports:
+      - "55432:5432"
+    volumes:
+      - travel_deals_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U travel_user -d travel_deals"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  travel_deals_pgdata:

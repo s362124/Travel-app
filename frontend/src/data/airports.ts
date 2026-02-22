@@ -1,0 +1,76 @@
+export type AirportOption = {
+  code: string;
+  city: string;
+  airport: string;
+  country: string;
+};
+
+export const AIRPORT_OPTIONS: AirportOption[] = [
+  { code: "OSL", city: "Oslo", airport: "Oslo Gardermoen", country: "Norway" },
+  { code: "BGO", city: "Bergen", airport: "Bergen Flesland", country: "Norway" },
+  { code: "TRD", city: "Trondheim", airport: "Trondheim Vaernes", country: "Norway" },
+  { code: "SVG", city: "Stavanger", airport: "Stavanger Sola", country: "Norway" },
+  { code: "CPH", city: "Copenhagen", airport: "Copenhagen Airport", country: "Denmark" },
+  { code: "ARN", city: "Stockholm", airport: "Stockholm Arlanda", country: "Sweden" },
+  { code: "GOT", city: "Gothenburg", airport: "Gothenburg Landvetter", country: "Sweden" },
+  { code: "HEL", city: "Helsinki", airport: "Helsinki Airport", country: "Finland" },
+  { code: "LHR", city: "London", airport: "Heathrow", country: "United Kingdom" },
+  { code: "LGW", city: "London", airport: "Gatwick", country: "United Kingdom" },
+  { code: "MAN", city: "Manchester", airport: "Manchester Airport", country: "United Kingdom" },
+  { code: "EDI", city: "Edinburgh", airport: "Edinburgh Airport", country: "United Kingdom" },
+  { code: "DUB", city: "Dublin", airport: "Dublin Airport", country: "Ireland" },
+  { code: "AMS", city: "Amsterdam", airport: "Schiphol", country: "Netherlands" },
+  { code: "BRU", city: "Brussels", airport: "Brussels Airport", country: "Belgium" },
+  { code: "CDG", city: "Paris", airport: "Charles de Gaulle", country: "France" },
+  { code: "ORY", city: "Paris", airport: "Orly", country: "France" },
+  { code: "FRA", city: "Frankfurt", airport: "Frankfurt Main", country: "Germany" },
+  { code: "MUC", city: "Munich", airport: "Munich Airport", country: "Germany" },
+  { code: "BER", city: "Berlin", airport: "Berlin Brandenburg", country: "Germany" },
+  { code: "ZRH", city: "Zurich", airport: "Zurich Airport", country: "Switzerland" },
+  { code: "VIE", city: "Vienna", airport: "Vienna International", country: "Austria" },
+  { code: "MAD", city: "Madrid", airport: "Adolfo Suarez Madrid-Barajas", country: "Spain" },
+  { code: "BCN", city: "Barcelona", airport: "Barcelona El Prat", country: "Spain" },
+  { code: "LIS", city: "Lisbon", airport: "Humberto Delgado", country: "Portugal" },
+  { code: "OPO", city: "Porto", airport: "Porto Airport", country: "Portugal" },
+  { code: "FCO", city: "Rome", airport: "Fiumicino", country: "Italy" },
+  { code: "MXP", city: "Milan", airport: "Malpensa", country: "Italy" },
+  { code: "ATH", city: "Athens", airport: "Athens International", country: "Greece" },
+  { code: "IST", city: "Istanbul", airport: "Istanbul Airport", country: "Turkey" },
+  { code: "DXB", city: "Dubai", airport: "Dubai International", country: "United Arab Emirates" },
+  { code: "DOH", city: "Doha", airport: "Hamad International", country: "Qatar" },
+  { code: "AUH", city: "Abu Dhabi", airport: "Abu Dhabi International", country: "United Arab Emirates" },
+  { code: "JFK", city: "New York", airport: "John F. Kennedy", country: "United States" },
+  { code: "EWR", city: "Newark", airport: "Newark Liberty", country: "United States" },
+  { code: "LGA", city: "New York", airport: "LaGuardia", country: "United States" },
+  { code: "BOS", city: "Boston", airport: "Logan", country: "United States" },
+  { code: "IAD", city: "Washington", airport: "Dulles", country: "United States" },
+  { code: "ORD", city: "Chicago", airport: "O'Hare", country: "United States" },
+  { code: "ATL", city: "Atlanta", airport: "Hartsfield-Jackson", country: "United States" },
+  { code: "MIA", city: "Miami", airport: "Miami International", country: "United States" },
+  { code: "DFW", city: "Dallas", airport: "Dallas/Fort Worth", country: "United States" },
+  { code: "LAX", city: "Los Angeles", airport: "Los Angeles International", country: "United States" },
+  { code: "SFO", city: "San Francisco", airport: "San Francisco International", country: "United States" },
+  { code: "SEA", city: "Seattle", airport: "Seattle-Tacoma", country: "United States" },
+  { code: "LAS", city: "Las Vegas", airport: "Harry Reid International", country: "United States" },
+  { code: "MEX", city: "Mexico City", airport: "Benito Juarez", country: "Mexico" },
+  { code: "YYZ", city: "Toronto", airport: "Pearson", country: "Canada" },
+  { code: "YUL", city: "Montreal", airport: "Pierre Elliott Trudeau", country: "Canada" },
+  { code: "YVR", city: "Vancouver", airport: "Vancouver International", country: "Canada" },
+  { code: "GRU", city: "Sao Paulo", airport: "Guarulhos", country: "Brazil" },
+  { code: "EZE", city: "Buenos Aires", airport: "Ezeiza", country: "Argentina" },
+  { code: "NRT", city: "Tokyo", airport: "Narita", country: "Japan" },
+  { code: "HND", city: "Tokyo", airport: "Haneda", country: "Japan" },
+  { code: "ICN", city: "Seoul", airport: "Incheon", country: "South Korea" },
+  { code: "SIN", city: "Singapore", airport: "Changi", country: "Singapore" },
+  { code: "BKK", city: "Bangkok", airport: "Suvarnabhumi", country: "Thailand" },
+  { code: "KUL", city: "Kuala Lumpur", airport: "Kuala Lumpur International", country: "Malaysia" },
+  { code: "HKG", city: "Hong Kong", airport: "Hong Kong International", country: "Hong Kong" },
+  { code: "SYD", city: "Sydney", airport: "Kingsford Smith", country: "Australia" },
+  { code: "MEL", city: "Melbourne", airport: "Melbourne Airport", country: "Australia" },
+  { code: "AKL", city: "Auckland", airport: "Auckland Airport", country: "New Zealand" },
+  { code: "CPT", city: "Cape Town", airport: "Cape Town International", country: "South Africa" }
+];
+
+export function airportLabel(airport: AirportOption): string {
+  return `${airport.city}, ${airport.country} - ${airport.code}`;
+}
